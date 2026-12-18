@@ -1,0 +1,33 @@
+{
+  "project_id": "P004",
+  "origin": "Agent Learning Lab/language-tools",
+  "original_acceptance_ids": [
+    "language-unit",
+    "translate-example",
+    "translate-reverse"
+  ],
+  "production_behavior": "UNCHANGED",
+  "source_files": [
+    {
+      "packaged_path": "translator.py",
+      "origin_relative_path": "language-tools/translator.py",
+      "sha256": "c4181b9999f98954f8247064c5db87746a823f19e5cc1f4b46b99a407b47239f"
+    },
+    {
+      "packaged_path": "test_translate.py",
+      "origin_relative_path": "language-tools/test_translate.py",
+      "sha256": "a96bb2af4c9eaf778f2e79384e57492e11c70f3b7df121b9f421b31ab727edc0"
+    }
+  ],
+  "fixture_policy": "Reviewed synthetic code-linked cases only; no personal/private/model/media/receipt payloads",
+  "rights": "MIT (house instrument written verbatim from the source README declaration); owned illustrative phrases CC0-1.0",
+  "allowlist": [
+    ".gitignore",
+    "README.md",
+    "requirements.txt",
+    "test_portable.py",
+    "test_translate.py",
+    "translator.py",
+    "SOURCE-PROVENANCE.json"
+  ]
+}
